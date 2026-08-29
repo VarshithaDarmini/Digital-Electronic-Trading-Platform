@@ -1,4 +1,4 @@
-const BASE = 'https://digital-electronic-trading-platform-2.onrender.com/api';
+const BASE = 'https://digital-electronic-trading-platform.onrender.com/api';
 
 function getToken() {
   return localStorage.getItem('tt_token');
