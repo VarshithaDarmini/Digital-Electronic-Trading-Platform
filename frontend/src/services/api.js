@@ -1,4 +1,4 @@
-const BASE = 'https://digital-electronic-trading-platform.onrender.com/api';
+const BASE = 'http://127.0.0.1:8000/api';
 
 function getToken() {
   return localStorage.getItem('tt_token');
