@@ -1,37 +1,60 @@
 # Digital Electronic Trading Platform
 
-## AI-Assisted Full-Stack Electronics Commerce & Trading Platform
-
-Digital Electronic Trading Platform is a full-stack electronics marketplace built with **React.js, Django REST Framework, and Python**, designed to provide a complete and intelligent experience for buying, selling, comparing, valuing, and upgrading electronic devices.
-
 ## 🎯 Project Objective
 
-The objective of this project is to go beyond traditional e-commerce by helping users make informed decisions throughout the **complete lifecycle of an electronic device**. Users can discover products, compare alternatives, purchase devices, sell existing electronics, estimate resale value, trade in devices, and explore suitable upgrades within a single platform.
+Digital Electronic Trading Platform is an AI-assisted full-stack electronics commerce and trading platform built with **React.js, Django REST Framework, and Python**.
 
-## 🌟 How It Is Different from Regular E-Commerce
+The objective of this project is to go beyond traditional e-commerce by supporting the **complete lifecycle of an electronic device**. Users can discover products, compare alternatives, purchase devices, sell existing electronics, estimate resale value, trade in devices, and explore suitable upgrades within a single platform.
 
-A conventional e-commerce platform mainly focuses on:
+The platform combines e-commerce functionality with intelligent decision-support features to help users make better decisions when buying, selling, valuing, and upgrading electronic devices.
 
-**Browse → Cart → Checkout → Order**
+## 🌟 Key Features
 
-This platform extends that experience with:
+- Product discovery and search
+- Product filtering and sorting
+- Product details and specifications
+- Wishlist management
+- Shopping cart
+- Checkout and order management
+- Product comparison
+- Electronics selling and listing management
+- Device resale-value estimation
+- Trade-in functionality
+- Upgrade assistance
+- Product reviews and review analysis
+- User authentication and account management
+- Notifications
+- Razorpay-compatible payment architecture
 
-**Discover → Compare → Buy → Sell → Value → Trade-In → Upgrade**
-
-It combines a **buyer marketplace, seller marketplace, e-commerce system, and AI-assisted decision-support features** instead of functioning only as an online product catalog.
-
-## 🤖 How AI Helps
+## 🤖 AI-Assisted Features
 
 AI-assisted functionality is integrated into important user workflows:
 
 - **AI Product Recommendation:** Recommends suitable products based on budget, category, use case, priorities, specifications, and ratings.
+
 - **Intelligent Product Comparison:** Evaluates multiple products based on priorities such as performance, price, value, battery, portability, gaming, and productivity.
-- **Smart Seller Pricing:** Helps sellers determine a suitable asking-price range using product, brand, category, and condition information.
+
+- **Smart Seller Pricing:** Helps determine a suitable asking-price range using product, brand, category, and condition information.
+
 - **Resale-Value Estimation:** Estimates the potential value of an existing device using factors such as original price, age, brand, category, and condition.
+
 - **Trade-In & Upgrade Assistance:** Connects an existing device's estimated value with suitable products for a potential upgrade.
+
 - **Review Analysis:** Identifies recurring positive and negative themes from product reviews to help users understand customer feedback faster.
 
 The current AI layer uses an **explainable rule-based scoring approach**, making recommendations and results transparent and understandable rather than presenting unexplained outputs.
+
+## 🔄 Complete Electronics Lifecycle
+
+Unlike a conventional e-commerce platform that mainly focuses on:
+
+**Browse → Cart → Checkout → Order**
+
+this platform extends the user journey to:
+
+**Discover → Compare → Buy → Sell → Value → Trade-In → Upgrade**
+
+This makes the platform more than a traditional online product catalog by combining **e-commerce, marketplace functionality, and AI-assisted decision support** within a unified electronics lifecycle.
 
 ## 🌐 Main Web Pages
 
@@ -55,6 +78,7 @@ The application includes dedicated interfaces for:
 ## 🛠️ Technology Stack
 
 ### Frontend
+
 - React.js
 - JavaScript
 - Vite
@@ -67,6 +91,7 @@ The application includes dedicated interfaces for:
 - Reusable Component Architecture
 
 ### Backend
+
 - Python
 - Django
 - Django REST Framework
@@ -75,12 +100,14 @@ The application includes dedicated interfaces for:
 - Authentication and Authorization
 
 ### Database
+
 - SQLite
 - Relational Data Modeling
 - Django ORM
 - Database Migrations
 
 ### AI & Intelligent Systems
+
 - Explainable Rule-Based AI
 - Recommendation Systems
 - Weighted Scoring
@@ -93,6 +120,7 @@ The application includes dedicated interfaces for:
 - Review Theme Analysis
 
 ### Other Technologies
+
 - REST APIs
 - Razorpay-Compatible Payment Architecture
 - Git
@@ -142,10 +170,18 @@ The application includes dedicated interfaces for:
 
 The core idea is to help users not only **buy electronics**, but also **understand, compare, sell, value, trade in, and upgrade their devices** through a single integrated experience.
 
-**Project Type:** AI-Assisted Full-Stack Electronics Commerce & Trading Platform  
-**Frontend:** React.js + Vite  
-**Backend:** Django + Django REST Framework  
-**Languages:** Python + JavaScript  
-**Database:** SQLite  
-**Architecture:** Client-Server + REST APIs  
+### Project Information
+
+**Project Type:** AI-Assisted Full-Stack Electronics Commerce & Trading Platform
+
+**Frontend:** React.js + Vite
+
+**Backend:** Django + Django REST Framework
+
+**Languages:** Python + JavaScript
+
+**Database:** SQLite
+
+**Architecture:** Client-Server + REST APIs
+
 **AI Approach:** Explainable Rule-Based Intelligence
