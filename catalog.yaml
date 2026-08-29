@@ -1,0 +1,555 @@
+# TechTrade product catalog
+# Image URLs use category/brand keyword photography (real stock photography,
+# not illustrations). Swap in your own licensed product photography for production.
+products:
+  # ---------------- LAPTOPS ----------------
+  - brand: HP
+    name: Pavilion 15
+    category: laptop
+    condition: new
+    price: 62990
+    original_price: 68990
+    rating: 4.3
+    review_count: 214
+    stock: 18
+    processor: Intel Core i5-1335U
+    ram: 16 GB
+    storage: 512 GB SSD
+    display: 15.6" FHD IPS
+    gpu: Intel Iris Xe
+    battery: 10 hours
+    weight: 1.75 kg
+    operating_system: Windows 11 Home
+    warranty: 1 Year Onsite Warranty
+    tags: "programming,everyday,student,productivity"
+    is_featured: true
+    image: "/media/products/hp_pavilion_15.jpg"
+    description: "The HP Pavilion 15 blends everyday performance with a comfortable keyboard and crisp display, making it a dependable choice for study, work and casual gaming."
+
+  - brand: Dell
+    name: Inspiron 15 3520
+    category: laptop
+    condition: new
+    price: 54990
+    original_price: 59990
+    rating: 4.1
+    review_count: 178
+    stock: 22
+    processor: Intel Core i3-1215U
+    ram: 8 GB
+    storage: 512 GB SSD
+    display: 15.6" FHD
+    gpu: Intel UHD Graphics
+    battery: 8 hours
+    weight: 1.85 kg
+    operating_system: Windows 11 Home
+    warranty: 1 Year Warranty
+    tags: "everyday,student,productivity"
+    is_featured: false
+    image: "/media/products/dell_inspiron_15_3520.jpg"
+    description: "A reliable, no-fuss laptop for browsing, documents and video calls, backed by Dell's dependable build quality."
+
+  - brand: Lenovo
+    name: IdeaPad Slim 5
+    category: laptop
+    condition: new
+    price: 71990
+    original_price: 79990
+    rating: 4.5
+    review_count: 302
+    stock: 15
+    processor: AMD Ryzen 7 7730U
+    ram: 16 GB
+    storage: 512 GB SSD
+    display: 14" 2.2K OLED
+    gpu: AMD Radeon Graphics
+    battery: 14 hours
+    weight: 1.38 kg
+    operating_system: Windows 11 Home
+    warranty: 1 Year Premium Care
+    tags: "programming,productivity,student,everyday"
+    is_featured: true
+    image: "/media/products/lenovo_ideapad_slim_5.jpg"
+    description: "Slim, light and long-lasting, the IdeaPad Slim 5 pairs a vivid OLED display with strong all-day battery life, ideal for programming on the move."
+
+  - brand: ASUS
+    name: TUF Gaming A15
+    category: laptop
+    condition: new
+    price: 82990
+    original_price: 92990
+    rating: 4.4
+    review_count: 256
+    stock: 12
+    processor: AMD Ryzen 7 7735HS
+    ram: 16 GB
+    storage: 1 TB SSD
+    display: 15.6" FHD 144Hz
+    gpu: NVIDIA RTX 4060 8GB
+    battery: 6 hours
+    weight: 2.2 kg
+    operating_system: Windows 11 Home
+    warranty: 1 Year Warranty
+    tags: "gaming,performance"
+    is_featured: true
+    image: "/media/products/asus_tuf_gaming_a15.jpg"
+    description: "Built for serious gaming with an RTX 4060 GPU and a 144Hz display, the TUF A15 also handles heavy multitasking with ease."
+
+  - brand: Apple
+    name: MacBook Air M2
+    category: laptop
+    condition: new
+    price: 99900
+    original_price: 114900
+    rating: 4.8
+    review_count: 512
+    stock: 10
+    processor: Apple M2
+    ram: 8 GB
+    storage: 256 GB SSD
+    display: 13.6" Liquid Retina
+    gpu: Apple 8-core GPU
+    battery: 18 hours
+    weight: 1.24 kg
+    operating_system: macOS
+    warranty: 1 Year Apple Warranty
+    tags: "programming,productivity,everyday,creative"
+    is_featured: true
+    image: "/media/products/apple_macbook_air_m2.jpg"
+    description: "The MacBook Air M2 delivers exceptional battery life and silent fanless performance in an ultra-portable aluminum body."
+
+  # ---------------- SMARTPHONES ----------------
+  - brand: Apple
+    name: iPhone 15
+    category: smartphone
+    condition: new
+    price: 71900
+    original_price: 79900
+    rating: 4.7
+    review_count: 890
+    stock: 25
+    processor: A16 Bionic
+    ram: 6 GB
+    storage: 128 GB
+    display: 6.1" Super Retina XDR
+    gpu: Apple 5-core GPU
+    battery: 20 hours video
+    weight: 0.171 kg
+    operating_system: iOS 17
+    warranty: 1 Year Apple Warranty
+    tags: "everyday,photography,productivity"
+    is_featured: true
+    image: "/media/products/apple_iphone_15.jpg"
+    description: "iPhone 15 brings the Dynamic Island, a 48MP main camera and USB-C to Apple's mainstream lineup."
+
+  - brand: Samsung
+    name: Galaxy S23
+    category: smartphone
+    condition: new
+    price: 64999
+    original_price: 74999
+    rating: 4.5
+    review_count: 645
+    stock: 20
+    processor: Snapdragon 8 Gen 2
+    ram: 8 GB
+    storage: 256 GB
+    display: 6.1" Dynamic AMOLED 2X
+    gpu: Adreno 740
+    battery: 22 hours video
+    weight: 0.168 kg
+    operating_system: Android 14
+    warranty: 1 Year Samsung Warranty
+    tags: "everyday,gaming,photography"
+    is_featured: true
+    image: "/media/products/samsung_galaxy_s23.jpg"
+    description: "A compact flagship with a bright AMOLED display and a versatile triple-camera system."
+
+  - brand: Google
+    name: Pixel 8
+    category: smartphone
+    condition: new
+    price: 55999
+    original_price: 59999
+    rating: 4.4
+    review_count: 320
+    stock: 16
+    processor: Google Tensor G3
+    ram: 8 GB
+    storage: 128 GB
+    display: 6.2" OLED 120Hz
+    gpu: Immortalis-G715s
+    battery: 24 hours
+    weight: 0.187 kg
+    operating_system: Android 14
+    warranty: 1 Year Warranty
+    tags: "photography,everyday"
+    is_featured: false
+    image: "/media/products/google_pixel_8.jpg"
+    description: "Pixel 8 pairs Google's best-in-class computational photography with clean, fast Android software."
+
+  - brand: OnePlus
+    name: OnePlus 12R
+    category: smartphone
+    condition: new
+    price: 39999
+    original_price: 45999
+    rating: 4.3
+    review_count: 410
+    stock: 30
+    processor: Snapdragon 8 Gen 2
+    ram: 16 GB
+    storage: 256 GB
+    display: 6.78" AMOLED 120Hz
+    gpu: Adreno 740
+    battery: 26 hours
+    weight: 0.207 kg
+    operating_system: Android 14 (OxygenOS)
+    warranty: 1 Year Warranty
+    tags: "gaming,performance,everyday"
+    is_featured: true
+    image: "/media/products/oneplus_12r.jpg"
+    description: "Flagship-grade performance and 100W fast charging at a mid-range price."
+
+  - brand: Xiaomi
+    name: Redmi Note 13 Pro
+    category: smartphone
+    condition: new
+    price: 24999
+    original_price: 28999
+    rating: 4.2
+    review_count: 560
+    stock: 40
+    processor: Snapdragon 7s Gen 2
+    ram: 8 GB
+    storage: 256 GB
+    display: 6.67" AMOLED 120Hz
+    gpu: Adreno 710
+    battery: 20 hours
+    weight: 0.187 kg
+    operating_system: Android 14 (MIUI)
+    warranty: 1 Year Warranty
+    tags: "everyday,student"
+    is_featured: false
+    image: "/media/products/xiaomi_redmi_note_13_pro.jpg"
+    description: "A well-rounded budget flagship with a sharp AMOLED display and a capable 200MP camera."
+
+  # ---------------- TVs ----------------
+  - brand: Samsung
+    name: Crystal UHD 55" CU7700
+    category: tv
+    condition: new
+    price: 46990
+    original_price: 54990
+    rating: 4.4
+    review_count: 240
+    stock: 14
+    display: "55\" 4K UHD"
+    processor: Crystal Processor 4K
+    operating_system: Tizen
+    warranty: 1 Year Warranty
+    tags: "everyday,entertainment"
+    is_featured: true
+    image: "/media/products/samsung_crystal_uhd_55_cu7700.jpg"
+    description: "Vivid 4K colour and smart features make this Crystal UHD TV a great everyday home entertainment upgrade."
+
+  - brand: LG
+    name: OLED C3 55"
+    category: tv
+    condition: new
+    price: 139990
+    original_price: 159990
+    rating: 4.8
+    review_count: 190
+    stock: 8
+    display: "55\" 4K OLED"
+    processor: a9 Gen6 AI Processor
+    operating_system: webOS
+    warranty: 1 Year Warranty
+    tags: "premium,entertainment"
+    is_featured: true
+    image: "/media/products/lg_oled_c3_55.jpg"
+    description: "Perfect blacks and instant pixel response make the OLED C3 a favourite for movies and gaming alike."
+
+  - brand: Sony
+    name: Bravia X75L 50"
+    category: tv
+    condition: new
+    price: 52990
+    original_price: 59990
+    rating: 4.3
+    review_count: 130
+    stock: 10
+    display: "50\" 4K HDR"
+    processor: X1 4K Processor
+    operating_system: Google TV
+    warranty: 1 Year Warranty
+    tags: "everyday,entertainment"
+    is_featured: false
+    image: "/media/products/sony_bravia_x75l_50.jpg"
+    description: "Sony's colour processing and Google TV smart platform in a dependable 4K package."
+
+  - brand: TCL
+    name: C645 QLED 43"
+    category: tv
+    condition: new
+    price: 28990
+    original_price: 33990
+    rating: 4.0
+    review_count: 95
+    stock: 20
+    display: "43\" QLED 4K"
+    operating_system: Google TV
+    warranty: 1 Year Warranty
+    tags: "budget,everyday"
+    is_featured: false
+    image: "/media/products/tcl_c645_qled_43.jpg"
+    description: "Bright QLED colour on a budget, with the full Google TV smart experience built in."
+
+  # ---------------- AUDIO ----------------
+  - brand: Sony
+    name: WH-1000XM5
+    category: audio
+    condition: new
+    price: 29990
+    original_price: 34990
+    rating: 4.8
+    review_count: 780
+    stock: 25
+    battery: 30 hours
+    weight: 0.25 kg
+    warranty: 1 Year Warranty
+    tags: "everyday,premium,travel"
+    is_featured: true
+    image: "/media/products/sony_wh_1000xm5.jpg"
+    description: "Industry-leading noise cancellation with rich, detailed sound - ideal for travel and focused work."
+
+  - brand: Bose
+    name: QuietComfort Ultra
+    category: audio
+    condition: new
+    price: 34990
+    original_price: 39990
+    rating: 4.7
+    review_count: 410
+    stock: 15
+    battery: 24 hours
+    weight: 0.253 kg
+    warranty: 1 Year Warranty
+    tags: "premium,travel"
+    is_featured: true
+    image: "/media/products/bose_quietcomfort_ultra.jpg"
+    description: "Immersive spatial audio and best-in-class comfort for all-day listening."
+
+  - brand: JBL
+    name: Tune 770NC
+    category: audio
+    condition: new
+    price: 6999
+    original_price: 8999
+    rating: 4.2
+    review_count: 620
+    stock: 45
+    battery: 44 hours
+    weight: 0.22 kg
+    warranty: 1 Year Warranty
+    tags: "budget,everyday"
+    is_featured: false
+    image: "/media/products/jbl_tune_770nc.jpg"
+    description: "Punchy JBL Pro Sound with active noise cancellation at an approachable price."
+
+  - brand: Apple
+    name: AirPods Pro 2
+    category: audio
+    condition: new
+    price: 24900
+    original_price: 26900
+    rating: 4.7
+    review_count: 900
+    stock: 30
+    battery: 6 hours (30 with case)
+    weight: 0.0053 kg
+    warranty: 1 Year Apple Warranty
+    tags: "everyday,premium"
+    is_featured: true
+    image: "/media/products/apple_airpods_pro_2.jpg"
+    description: "Adaptive noise cancellation and a personalised spatial audio experience in Apple's smallest true wireless earbuds."
+
+  # ---------------- CAMERAS ----------------
+  - brand: Canon
+    name: EOS R50
+    category: camera
+    condition: new
+    price: 68990
+    original_price: 74990
+    rating: 4.5
+    review_count: 88
+    stock: 9
+    display: "2.95\" Vari-angle touchscreen"
+    processor: DIGIC X
+    warranty: 2 Year Warranty
+    tags: "photography,creative"
+    is_featured: false
+    image: "/media/products/canon_eos_r50.jpg"
+    description: "A compact, beginner-friendly mirrorless camera with fast autofocus for photos and 4K video."
+
+  - brand: Sony
+    name: Alpha ZV-E10
+    category: camera
+    condition: new
+    price: 74990
+    original_price: 79990
+    rating: 4.6
+    review_count: 130
+    stock: 7
+    display: "3.0\" Vari-angle touchscreen"
+    warranty: 1 Year Warranty
+    tags: "photography,creative,vlogging"
+    is_featured: true
+    image: "/media/products/sony_alpha_zv_e10.jpg"
+    description: "Purpose-built for vlogging and content creation with a large APS-C sensor and background-defocus mode."
+
+  - brand: GoPro
+    name: HERO12 Black
+    category: camera
+    condition: new
+    price: 39990
+    original_price: 44990
+    rating: 4.4
+    review_count: 260
+    stock: 18
+    battery: 2.5 hours (4K60)
+    warranty: 1 Year Warranty
+    tags: "adventure,creative"
+    is_featured: false
+    image: "/media/products/gopro_hero12_black.jpg"
+    description: "Rugged, waterproof action camera with class-leading stabilisation for adventure footage."
+
+  # ---------------- GAMING ----------------
+  - brand: PlayStation
+    name: PS5 Slim
+    category: gaming
+    condition: new
+    price: 54990
+    original_price: 59990
+    rating: 4.8
+    review_count: 640
+    stock: 20
+    storage: 1 TB SSD
+    warranty: 1 Year Warranty
+    tags: "gaming,entertainment"
+    is_featured: true
+    image: "/media/products/playstation_5_slim.jpg"
+    description: "Lightning-fast load times and stunning 4K gaming in Sony's redesigned, more compact console."
+
+  - brand: Xbox
+    name: Series X
+    category: gaming
+    condition: new
+    price: 52990
+    original_price: 56990
+    rating: 4.7
+    review_count: 480
+    stock: 16
+    storage: 1 TB SSD
+    warranty: 1 Year Warranty
+    tags: "gaming,entertainment"
+    is_featured: false
+    image: "/media/products/xbox_series_x.jpg"
+    description: "Microsoft's most powerful console, with Game Pass access to hundreds of titles."
+
+  - brand: Nintendo
+    name: Switch OLED
+    category: gaming
+    condition: new
+    price: 32990
+    original_price: 34990
+    rating: 4.6
+    review_count: 720
+    stock: 28
+    display: "7\" OLED"
+    warranty: 1 Year Warranty
+    tags: "gaming,family,portable"
+    is_featured: true
+    image: "/media/products/nintendo_switch_oled.jpg"
+    description: "Play at home or on the go with a vivid OLED screen and Nintendo's beloved exclusive library."
+
+  # ---------------- WEARABLES ----------------
+  - brand: Apple
+    name: Watch Series 9
+    category: wearable
+    condition: new
+    price: 41900
+    original_price: 45900
+    rating: 4.7
+    review_count: 390
+    stock: 22
+    battery: 18 hours
+    warranty: 1 Year Apple Warranty
+    tags: "fitness,everyday"
+    is_featured: true
+    image: "/media/products/apple_watch_series_9.jpg"
+    description: "Apple's most capable watch yet, with a brighter display and on-device Siri for quick actions."
+
+  - brand: Samsung
+    name: Galaxy Watch 6
+    category: wearable
+    condition: new
+    price: 28999
+    original_price: 32999
+    rating: 4.4
+    review_count: 210
+    stock: 25
+    battery: 40 hours
+    warranty: 1 Year Warranty
+    tags: "fitness,everyday"
+    is_featured: false
+    image: "/media/products/samsung_galaxy_watch_6.jpg"
+    description: "A sleek Wear OS smartwatch with detailed sleep and fitness tracking."
+
+  - brand: Fitbit
+    name: Charge 6
+    category: wearable
+    condition: new
+    price: 14999
+    original_price: 16999
+    rating: 4.3
+    review_count: 340
+    stock: 35
+    battery: 7 days
+    warranty: 1 Year Warranty
+    tags: "fitness,budget"
+    is_featured: false
+    image: "/media/products/fitbit_charge_6.jpg"
+    description: "A comfortable, week-long-battery fitness tracker with built-in GPS and heart-rate tracking."
+
+  # ---------------- ACCESSORIES ----------------
+  - brand: Logitech
+    name: MX Master 3S
+    category: accessory
+    condition: new
+    price: 8995
+    original_price: 9995
+    rating: 4.8
+    review_count: 510
+    stock: 40
+    warranty: 1 Year Warranty
+    tags: "productivity,everyday"
+    is_featured: false
+    image: "/media/products/logitech_mx_master_3s.jpg"
+    description: "A premium ergonomic mouse with an ultra-quiet click and precision scroll wheel for all-day productivity."
+
+  - brand: Anker
+    name: 737 Power Bank 24000mAh
+    category: accessory
+    condition: new
+    price: 8999
+    original_price: 10999
+    rating: 4.6
+    review_count: 275
+    stock: 33
+    warranty: 1.5 Year Warranty
+    tags: "travel,everyday"
+    is_featured: false
+    image: "/media/products/anker_737_power_bank_24000mah.jpg"
+    description: "High-capacity fast charging on the go, with a built-in smart display showing exact battery percentage."

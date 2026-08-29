@@ -1,0 +1,47 @@
+# TechTrade AI configuration
+# Weights and thresholds for the explainable scoring engines in backend/ai/
+# Adjust these values to tune recommendation, comparison and pricing behaviour
+# without touching the scoring code itself.
+
+features:
+  shopping_assistant:
+    enabled: true
+    description: "✨ Find My Device - budget/use-case/priority based buyer-fit scoring"
+    weights:
+      budget_compatibility: 30
+      use_case_match: 25
+      priority_match: 30
+      rating_boost: 15
+
+  smart_comparison:
+    enabled: true
+    description: "✨ AI Comparison Result - per-priority ranked scoring across 2-4 products"
+    default_priorities: [performance, price, battery, portability]
+
+  review_summary:
+    enabled: true
+    description: "✨ AI Review Summary - keyword-theme extraction across product reviews"
+    min_reviews_for_summary: 1
+
+  seller_price_suggestion:
+    enabled: true
+    description: "✨ Smart Price Suggestion - condition/category/brand adjusted fair-value range"
+    condition_multipliers:
+      new: 1.00
+      like_new: 0.90
+      excellent: 0.82
+      good: 0.70
+      fair: 0.55
+    suggested_range_spread_pct: 5
+
+  trade_in:
+    enabled: true
+    description: "Trade-In & Upgrade - resale value estimate for a user's existing device"
+    depreciation_per_year_pct: 15
+    minimum_depreciation_floor_pct: 40
+
+notes: >
+  All AI features in this prototype use explainable, rule-based scoring rather
+  than a trained machine-learning model. The code is structured (see
+  backend/ai/) so that a trained model or an external LLM API can later be
+  substituted behind the same function signatures.

@@ -1,0 +1,7 @@
+Django==4.2.30
+djangorestframework==3.18.0
+django-cors-headers==4.9.0
+PyYAML==6.0.3
+Pillow==12.3.0
+# Optional: only required if you configure live Razorpay credentials
+razorpay==1.4.2
